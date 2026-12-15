@@ -1,0 +1,10 @@
+npm create vite@latest taskmanager -- --template react
+npm create vite@latest taskmanager
+
+cd taskmanager (смена папки)
+
+npm install 
+npm install react-router-dom
+npm run dev
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
